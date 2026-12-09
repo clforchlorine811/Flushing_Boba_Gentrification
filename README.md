@@ -2,9 +2,9 @@
 ### Created by Clara Lee for the course Command-Line GIS. 
 
 ## Concentration of Asian Population in Flushing, Queens Over Time 
-This is the first static map I created, depicting the shift in concentration of the Asian population in Flushing, Queens over time! 
+This is the first static map I created, depicting the shift in concentration of the Asian population in Flushing at the block group level over time! 
 
-!(./asian_pop_flushing.png)
+![Static map comparing the concentration of Asian population in Flushing at the block group level from 2014 to 2024](./asian_pop_flushing.png)
 
 ## Interactive Map
 
