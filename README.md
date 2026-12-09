@@ -4,7 +4,7 @@
 ## Concentration of Asian Population in Flushing, Queens Over Time 
 This is the first static map I created, depicting the shift in concentration of the Asian population in Flushing, Queens over time! 
 
-<iframe src="asian_pop_flushing.png" height="500" width="100%"></iframe>
+(./asian_pop_flushing.png)
 
 ## Interactive Map
 
