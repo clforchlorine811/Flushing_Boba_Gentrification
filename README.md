@@ -12,4 +12,4 @@ This is the interactive map I created, complete with a heat map, custom icons to
 
 <iframe src="flushing_boba_webmap_draft.html" height="855" width="100%"></iframe>
 
-You can explore this map in more depth [as its own web page here](flushing_boba_webmap_draft.html)
+You can explore this map in more depth [as its own web page here.](flushing_boba_webmap_draft.html)
