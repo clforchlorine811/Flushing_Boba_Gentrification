@@ -6,7 +6,8 @@ This project visually examining the correlation between the presence of boba sho
 
 ## Concentration of Asian Population in Flushing, Queens Over Time 
 This is the first static map I created, depicting the shift in concentration of the Asian population in Flushing at the block group level from 2014 to 2024. Though I did not have data to when these boba shops opened, it's important to remember that boba was not very popular in the United States until recently. Boba was invented in Taiwan in the 1980s, and did not arrive in the U.S. until the 1990s when Taiwanese immigrants started coming to the U.S. Boba did not become mainstream until the early 2000s, with the expansion of brands into the American market like Gong Cha (founded in 2006) and Kung Fu Tea (founded in 2010). 
-Notably, through these small multiples map, many of the block groups located around where Flushing Main Street would be that had a high concentration of Asian population in 2014 had a decrease in the percentage of Asian population in 2024. This demographic change over time could potentially be interpreted as the displacement of Asian people away from Flushing Main Street as boba shops continue to proliferate in the area. 
+
+Notably, through this comparative map, many of the block groups located around where Flushing Main Street would be that had a high concentration of Asian population in 2014 had a decrease in the percentage of Asian population in 2024. This demographic change over time could potentially be interpreted as the displacement of Asian people away from Flushing Main Street as boba shops continue to proliferate in the area. 
 
 ![Static map comparing the concentration of Asian population in Flushing at the block group level from 2014 to 2024](asian_pop_flushing.png)
 
