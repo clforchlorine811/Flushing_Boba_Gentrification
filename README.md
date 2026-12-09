@@ -1,5 +1,5 @@
 # Boba Gentrification in Flushing, Queens, NY
-## Created by Clara Lee for the course Command-Line GIS. 
+### Created by Clara Lee for the course Command-Line GIS. 
 
 ## Concentration of Asian Population in Flushing, Queens Over Time 
 This is the first static map I created, depicting the shift in concentration of the Asian population in Flushing, Queens over time! 
