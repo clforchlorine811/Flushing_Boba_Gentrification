@@ -11,7 +11,7 @@ Notably, through this comparative map, many of the block groups located around w
 
 ![Static map comparing the concentration of Asian population in Flushing at the block group level from 2014 to 2024](asian_pop_flushing.png)
 
-## Interactive Map
+## Interactive Map ROUGHT DRAFT!!!!!!
 
 This is the interactive map I created, complete with a heat map, custom icons to denote the location of each boba shop, and more! 
 
