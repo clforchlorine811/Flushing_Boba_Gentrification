@@ -1,0 +1,2768 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_9fc872284f7b440c6229b965843e29ff {
+                    position: relative;
+                    width: 900.0px;
+                    height: 850.0px;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_9fc872284f7b440c6229b965843e29ff" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_9fc872284f7b440c6229b965843e29ff = L.map(
+                "map_9fc872284f7b440c6229b965843e29ff",
+                {
+                    center: [40.759444, -73.830278],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 15,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_25e1dc7c8cfda7c3eaa32d15e5560ab3 = L.tileLayer(
+                "https://basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}.png?key=cb1_4kgr_1_96b904f62fc32af59291c5db",
+                {
+  "minZoom": 0,
+  "maxZoom": 40,
+  "maxNativeZoom": 40,
+  "noWrap": false,
+  "attribution": "\u00a9 OpenStreetMap contributors \u00a9 CARTO",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_25e1dc7c8cfda7c3eaa32d15e5560ab3.addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+            var tile_layer_78c9035b09a9deecd4374b71b5b02ccf = L.tileLayer(
+                "https://basemaps.cartocdn.com/rastertiles/dark_all/{z}/{x}/{y}.png?key=cb1_4kgr_1_96b904f62fc32af59291c5db",
+                {
+  "minZoom": 0,
+  "maxZoom": 40,
+  "maxNativeZoom": 40,
+  "noWrap": false,
+  "attribution": "\u00a9 OpenStreetMap contributors \u00a9 CARTO",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            var marker_a52b6baa1d0a7b56957f5d1856976be9 = L.marker(
+                [40.75159, -73.82579],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var icon_8e37c14c926db9412e7d92de157b90e8 = L.icon({
+  "iconUrl": "https://github.com/clforchlorine811/boba_icon/blob/main/boba_icon.png?raw=true",
+  "iconSize": [50, 50],
+  "iconAnchor": [20, 25],
+  "popupAnchor": [20, -25],
+});
+        
+    
+        var popup_d223b02f9bb396d4b8746e2c15908dd4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7102b458a607644e366a4fcbb11fbb5b = $(`<div id="html_7102b458a607644e366a4fcbb11fbb5b" style="width: 100.0%; height: 100.0%;"><b>Name:</b> UMI Tea Chicken & Ramen<br><b>Address:</b> 4341 Main St, Flushing, NY 11355<br><b>Rating:</b> 2.0 ⭐</div>`)[0];
+                popup_d223b02f9bb396d4b8746e2c15908dd4.setContent(html_7102b458a607644e366a4fcbb11fbb5b);
+            
+        
+
+        marker_a52b6baa1d0a7b56957f5d1856976be9.bindPopup(popup_d223b02f9bb396d4b8746e2c15908dd4)
+        ;
+
+        
+    
+    
+            marker_a52b6baa1d0a7b56957f5d1856976be9.bindTooltip(
+                `<div>
+                     UMI Tea Chicken & Ramen
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a52b6baa1d0a7b56957f5d1856976be9.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_e7c2d8391ef77d1767305471b606a458 = L.marker(
+                [40.75726000000001, -73.82243],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_c52466fb29755054ad5e2e48cb0fc70c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_70521f097c3e8ca48215aa6654762562 = $(`<div id="html_70521f097c3e8ca48215aa6654762562" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Myu<br><b>Address:</b> 41-90 Bowne St, Queens, NY 11355<br><b>Rating:</b> 0.0 ⭐</div>`)[0];
+                popup_c52466fb29755054ad5e2e48cb0fc70c.setContent(html_70521f097c3e8ca48215aa6654762562);
+            
+        
+
+        marker_e7c2d8391ef77d1767305471b606a458.bindPopup(popup_c52466fb29755054ad5e2e48cb0fc70c)
+        ;
+
+        
+    
+    
+            marker_e7c2d8391ef77d1767305471b606a458.bindTooltip(
+                `<div>
+                     Myu
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e7c2d8391ef77d1767305471b606a458.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_944bb3641d8ed9e920bf8cb71c6ce17c = L.marker(
+                [40.75730500000002, -73.822475],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_455c50f11fc6252b213e92a105af57b4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1d2672b3aa3f80c6dcbd631b33e45885 = $(`<div id="html_1d2672b3aa3f80c6dcbd631b33e45885" style="width: 100.0%; height: 100.0%;"><b>Name:</b> 67 Tea House<br><b>Address:</b> 41-94 Bowne St, Flushing, NY 11355<br><b>Rating:</b> 4.5 ⭐</div>`)[0];
+                popup_455c50f11fc6252b213e92a105af57b4.setContent(html_1d2672b3aa3f80c6dcbd631b33e45885);
+            
+        
+
+        marker_944bb3641d8ed9e920bf8cb71c6ce17c.bindPopup(popup_455c50f11fc6252b213e92a105af57b4)
+        ;
+
+        
+    
+    
+            marker_944bb3641d8ed9e920bf8cb71c6ce17c.bindTooltip(
+                `<div>
+                     67 Tea House
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_944bb3641d8ed9e920bf8cb71c6ce17c.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_04a92a9b019353c1817f9521c0c420c8 = L.marker(
+                [40.754764000000016, -73.827512],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_59e9f72f6861c22aa889612461103b91 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7b477f8376b09146ae3fd369ff5994e3 = $(`<div id="html_7b477f8376b09146ae3fd369ff5994e3" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Möge Tee<br><b>Address:</b> 42-35 Main st, Unit D, Flushing, NY 11354<br><b>Rating:</b> 2.9 ⭐</div>`)[0];
+                popup_59e9f72f6861c22aa889612461103b91.setContent(html_7b477f8376b09146ae3fd369ff5994e3);
+            
+        
+
+        marker_04a92a9b019353c1817f9521c0c420c8.bindPopup(popup_59e9f72f6861c22aa889612461103b91)
+        ;
+
+        
+    
+    
+            marker_04a92a9b019353c1817f9521c0c420c8.bindTooltip(
+                `<div>
+                     Möge Tee
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_04a92a9b019353c1817f9521c0c420c8.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_f47cc72bf77624ffcd66a8ef905744b5 = L.marker(
+                [40.75799, -73.828332],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_5e198254ef4589568181483f1b3a0b8d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e022443d0b75d1958b2a248ed0c88e10 = $(`<div id="html_e022443d0b75d1958b2a248ed0c88e10" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Rainbow Bakery<br><b>Address:</b> 41-39 Kissena Blvd, Flushing, NY 11355<br><b>Rating:</b> 3.8 ⭐</div>`)[0];
+                popup_5e198254ef4589568181483f1b3a0b8d.setContent(html_e022443d0b75d1958b2a248ed0c88e10);
+            
+        
+
+        marker_f47cc72bf77624ffcd66a8ef905744b5.bindPopup(popup_5e198254ef4589568181483f1b3a0b8d)
+        ;
+
+        
+    
+    
+            marker_f47cc72bf77624ffcd66a8ef905744b5.bindTooltip(
+                `<div>
+                     Rainbow Bakery
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f47cc72bf77624ffcd66a8ef905744b5.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_b52598cb1653e2aca0b2bd50b1c7ebcc = L.marker(
+                [40.75685363803781, -73.8291453],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_874a966939a825bd342b0a36f2c369f5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_87938272ac64242695f72844f50d8af5 = $(`<div id="html_87938272ac64242695f72844f50d8af5" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Wei Ting<br><b>Address:</b> 41-46 Main St, Queens, NY 11355<br><b>Rating:</b> 0.0 ⭐</div>`)[0];
+                popup_874a966939a825bd342b0a36f2c369f5.setContent(html_87938272ac64242695f72844f50d8af5);
+            
+        
+
+        marker_b52598cb1653e2aca0b2bd50b1c7ebcc.bindPopup(popup_874a966939a825bd342b0a36f2c369f5)
+        ;
+
+        
+    
+    
+            marker_b52598cb1653e2aca0b2bd50b1c7ebcc.bindTooltip(
+                `<div>
+                     Wei Ting
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b52598cb1653e2aca0b2bd50b1c7ebcc.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_3d6bba70969bba9f36138d2f8769e9e3 = L.marker(
+                [40.760223853886295, -73.8264785798832],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_17258a43447735d3a1f72ad1bcb29ed2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c351ec37803cd3955e4d5efd7f4037e2 = $(`<div id="html_c351ec37803cd3955e4d5efd7f4037e2" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Gong Cha<br><b>Address:</b> 40-06 Union St, Flushing, NY 11354<br><b>Rating:</b> 3.5 ⭐</div>`)[0];
+                popup_17258a43447735d3a1f72ad1bcb29ed2.setContent(html_c351ec37803cd3955e4d5efd7f4037e2);
+            
+        
+
+        marker_3d6bba70969bba9f36138d2f8769e9e3.bindPopup(popup_17258a43447735d3a1f72ad1bcb29ed2)
+        ;
+
+        
+    
+    
+            marker_3d6bba70969bba9f36138d2f8769e9e3.bindTooltip(
+                `<div>
+                     Gong Cha
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3d6bba70969bba9f36138d2f8769e9e3.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_19d2092e458c1e7f8761dab68cda4bcc = L.marker(
+                [40.75696500000001, -73.829318],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_dbce6eb3922907f076b39bf4b15fad1f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_50d3a9df11eca5369481838458522789 = $(`<div id="html_50d3a9df11eca5369481838458522789" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Vivi Bubble Tea<br><b>Address:</b> 41-42 Main St, Flushing, NY 11355<br><b>Rating:</b> 3.6 ⭐</div>`)[0];
+                popup_dbce6eb3922907f076b39bf4b15fad1f.setContent(html_50d3a9df11eca5369481838458522789);
+            
+        
+
+        marker_19d2092e458c1e7f8761dab68cda4bcc.bindPopup(popup_dbce6eb3922907f076b39bf4b15fad1f)
+        ;
+
+        
+    
+    
+            marker_19d2092e458c1e7f8761dab68cda4bcc.bindTooltip(
+                `<div>
+                     Vivi Bubble Tea
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_19d2092e458c1e7f8761dab68cda4bcc.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_ec9c853517a97da4666d1b31a936f1ab = L.marker(
+                [40.75720912392782, -73.82941691353558],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_e209acf97aa74b72234c92104b28f4ec = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ad706faddc2725f608841d6c8c10fb13 = $(`<div id="html_ad706faddc2725f608841d6c8c10fb13" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Good Coconut<br><b>Address:</b> 41-28 Main St, Ste T6, Flushing, NY 11354<br><b>Rating:</b> 4.7 ⭐</div>`)[0];
+                popup_e209acf97aa74b72234c92104b28f4ec.setContent(html_ad706faddc2725f608841d6c8c10fb13);
+            
+        
+
+        marker_ec9c853517a97da4666d1b31a936f1ab.bindPopup(popup_e209acf97aa74b72234c92104b28f4ec)
+        ;
+
+        
+    
+    
+            marker_ec9c853517a97da4666d1b31a936f1ab.bindTooltip(
+                `<div>
+                     Good Coconut
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ec9c853517a97da4666d1b31a936f1ab.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_e6d809b3f4c338122435f4e22af30460 = L.marker(
+                [40.75832305679002, -73.82882540540041],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_c3f12f1abd53753186d902f9d9e7acea = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_da9c63eaa5ee1afcbf7eb65d1a17d0ab = $(`<div id="html_da9c63eaa5ee1afcbf7eb65d1a17d0ab" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Mixue<br><b>Address:</b> 41-01 Kissena Blvd, Queens, NY 11355<br><b>Rating:</b> 3.4 ⭐</div>`)[0];
+                popup_c3f12f1abd53753186d902f9d9e7acea.setContent(html_da9c63eaa5ee1afcbf7eb65d1a17d0ab);
+            
+        
+
+        marker_e6d809b3f4c338122435f4e22af30460.bindPopup(popup_c3f12f1abd53753186d902f9d9e7acea)
+        ;
+
+        
+    
+    
+            marker_e6d809b3f4c338122435f4e22af30460.bindTooltip(
+                `<div>
+                     Mixue
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e6d809b3f4c338122435f4e22af30460.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_e13d13f4308bccf514bd2fbef716866b = L.marker(
+                [40.75800100000001, -73.8299476772982],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_14a8c024d0bc9ac8adbd3bc1124abe09 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_02fa787506f508ba2af2f548a07c8cc3 = $(`<div id="html_02fa787506f508ba2af2f548a07c8cc3" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Chun Yang Tea<br><b>Address:</b> 133-41 41st Ave, Flushing, NY 11355<br><b>Rating:</b> 4.4 ⭐</div>`)[0];
+                popup_14a8c024d0bc9ac8adbd3bc1124abe09.setContent(html_02fa787506f508ba2af2f548a07c8cc3);
+            
+        
+
+        marker_e13d13f4308bccf514bd2fbef716866b.bindPopup(popup_14a8c024d0bc9ac8adbd3bc1124abe09)
+        ;
+
+        
+    
+    
+            marker_e13d13f4308bccf514bd2fbef716866b.bindTooltip(
+                `<div>
+                     Chun Yang Tea
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e13d13f4308bccf514bd2fbef716866b.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_19b8b4d79033cb9884b9f1e2bf43d7d0 = L.marker(
+                [40.75815999999999, -73.82982],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_4254f1a2b2030ee00b76270f11ef386d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_09b0a8ed3ff850ee197fb40df8a9fe09 = $(`<div id="html_09b0a8ed3ff850ee197fb40df8a9fe09" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Xing Fu Tang<br><b>Address:</b> 40-52 Main St, Flushing, NY 11345<br><b>Rating:</b> 4.2 ⭐</div>`)[0];
+                popup_4254f1a2b2030ee00b76270f11ef386d.setContent(html_09b0a8ed3ff850ee197fb40df8a9fe09);
+            
+        
+
+        marker_19b8b4d79033cb9884b9f1e2bf43d7d0.bindPopup(popup_4254f1a2b2030ee00b76270f11ef386d)
+        ;
+
+        
+    
+    
+            marker_19b8b4d79033cb9884b9f1e2bf43d7d0.bindTooltip(
+                `<div>
+                     Xing Fu Tang
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_19b8b4d79033cb9884b9f1e2bf43d7d0.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_3a04ed4cb551ce1712c898c9deb02044 = L.marker(
+                [40.760283809559596, -73.82817159999995],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_b88c760311359405572f877d7267bc7f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_eabcd132e3c522236762f2737246f739 = $(`<div id="html_eabcd132e3c522236762f2737246f739" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Nuan Xin Rice Roll 暖心飯糰<br><b>Address:</b> 136 - 55 Roosevelt Ave, Flushing, NY 11354<br><b>Rating:</b> 3.9 ⭐</div>`)[0];
+                popup_b88c760311359405572f877d7267bc7f.setContent(html_eabcd132e3c522236762f2737246f739);
+            
+        
+
+        marker_3a04ed4cb551ce1712c898c9deb02044.bindPopup(popup_b88c760311359405572f877d7267bc7f)
+        ;
+
+        
+    
+    
+            marker_3a04ed4cb551ce1712c898c9deb02044.bindTooltip(
+                `<div>
+                     Nuan Xin Rice Roll 暖心飯糰
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3a04ed4cb551ce1712c898c9deb02044.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_62ce82ddab5290af1c820f8184a4d619 = L.marker(
+                [40.75933000000001, -73.829155],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_0278a991f61f290e303cdd7332b410ae = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4c3c62915c0f2347c01ad34a6b30c9ea = $(`<div id="html_4c3c62915c0f2347c01ad34a6b30c9ea" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Select by Kung Fu Tea<br><b>Address:</b> 136-20 Roosevelt Ave, Ste 7, Flushing, NY 11354<br><b>Rating:</b> 0.0 ⭐</div>`)[0];
+                popup_0278a991f61f290e303cdd7332b410ae.setContent(html_4c3c62915c0f2347c01ad34a6b30c9ea);
+            
+        
+
+        marker_62ce82ddab5290af1c820f8184a4d619.bindPopup(popup_0278a991f61f290e303cdd7332b410ae)
+        ;
+
+        
+    
+    
+            marker_62ce82ddab5290af1c820f8184a4d619.bindTooltip(
+                `<div>
+                     Select by Kung Fu Tea
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_62ce82ddab5290af1c820f8184a4d619.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_ed4923e8ba223fa78295c08800fe1f41 = L.marker(
+                [40.7593046, -73.82913429999999],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_2d05c73a6995a47e0fc29313d81dae17 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2daeefba67cccb9d9ba68f3f5d501ce4 = $(`<div id="html_2daeefba67cccb9d9ba68f3f5d501ce4" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Tiger Sugar<br><b>Address:</b> 136-20 Roosevelt Ave, Ste 12, New World Mall, Flushing, NY 11354<br><b>Rating:</b> 4.0 ⭐</div>`)[0];
+                popup_2d05c73a6995a47e0fc29313d81dae17.setContent(html_2daeefba67cccb9d9ba68f3f5d501ce4);
+            
+        
+
+        marker_ed4923e8ba223fa78295c08800fe1f41.bindPopup(popup_2d05c73a6995a47e0fc29313d81dae17)
+        ;
+
+        
+    
+    
+            marker_ed4923e8ba223fa78295c08800fe1f41.bindTooltip(
+                `<div>
+                     Tiger Sugar
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ed4923e8ba223fa78295c08800fe1f41.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_2c939511c9a3f83c38d454effa9caf7c = L.marker(
+                [40.759361999999996, -73.8290939],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_6496d1838c81c7db7f77d5ec64a3599c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e3d58600148bc4b4f4fe92f77a9a8b20 = $(`<div id="html_e3d58600148bc4b4f4fe92f77a9a8b20" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Mask Hotpot Galatea<br><b>Address:</b> 136-20 Roosevelt Ave, Flushing, NY 11354<br><b>Rating:</b> 4.0 ⭐</div>`)[0];
+                popup_6496d1838c81c7db7f77d5ec64a3599c.setContent(html_e3d58600148bc4b4f4fe92f77a9a8b20);
+            
+        
+
+        marker_2c939511c9a3f83c38d454effa9caf7c.bindPopup(popup_6496d1838c81c7db7f77d5ec64a3599c)
+        ;
+
+        
+    
+    
+            marker_2c939511c9a3f83c38d454effa9caf7c.bindTooltip(
+                `<div>
+                     Mask Hotpot Galatea
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2c939511c9a3f83c38d454effa9caf7c.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_1e2b3c69a86a81b18e1bf7f42c5f41f1 = L.marker(
+                [40.759361999999996, -73.8290939],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_ae1ae0bc2191b1c80f3e08b7fc2580f2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_95fd133bf6aec73a3b39b11576a82d64 = $(`<div id="html_95fd133bf6aec73a3b39b11576a82d64" style="width: 100.0%; height: 100.0%;"><b>Name:</b> TBaar<br><b>Address:</b> 136-20 Roosevelt Ave, Flushing, NY 11355<br><b>Rating:</b> 4.1 ⭐</div>`)[0];
+                popup_ae1ae0bc2191b1c80f3e08b7fc2580f2.setContent(html_95fd133bf6aec73a3b39b11576a82d64);
+            
+        
+
+        marker_1e2b3c69a86a81b18e1bf7f42c5f41f1.bindPopup(popup_ae1ae0bc2191b1c80f3e08b7fc2580f2)
+        ;
+
+        
+    
+    
+            marker_1e2b3c69a86a81b18e1bf7f42c5f41f1.bindTooltip(
+                `<div>
+                     TBaar
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1e2b3c69a86a81b18e1bf7f42c5f41f1.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_16ec3b62a45d02ed262147de2e3a8c3d = L.marker(
+                [40.76018175524394, -73.8284074],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_771db602169cae6c467000e1f61f7a71 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1d499c3bb6f74ad502c2b83f40274838 = $(`<div id="html_1d499c3bb6f74ad502c2b83f40274838" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Cuppa Tea<br><b>Address:</b> 136-47 Roosevelt Ave, New York, NY 11354<br><b>Rating:</b> 1.0 ⭐</div>`)[0];
+                popup_771db602169cae6c467000e1f61f7a71.setContent(html_1d499c3bb6f74ad502c2b83f40274838);
+            
+        
+
+        marker_16ec3b62a45d02ed262147de2e3a8c3d.bindPopup(popup_771db602169cae6c467000e1f61f7a71)
+        ;
+
+        
+    
+    
+            marker_16ec3b62a45d02ed262147de2e3a8c3d.bindTooltip(
+                `<div>
+                     Cuppa Tea
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_16ec3b62a45d02ed262147de2e3a8c3d.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_bc485c2954fa7cd67d204d668c3eca90 = L.marker(
+                [40.76027, -73.82834],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_aa3a1e883728ccc46159ed4f77b8caa0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4c7296eed883a2f41ec66e81129989e9 = $(`<div id="html_4c7296eed883a2f41ec66e81129989e9" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Tiger Hill<br><b>Address:</b> 136-49 Roosevelt Ave, Ste 1, Flushing, NY 11354<br><b>Rating:</b> 3.5 ⭐</div>`)[0];
+                popup_aa3a1e883728ccc46159ed4f77b8caa0.setContent(html_4c7296eed883a2f41ec66e81129989e9);
+            
+        
+
+        marker_bc485c2954fa7cd67d204d668c3eca90.bindPopup(popup_aa3a1e883728ccc46159ed4f77b8caa0)
+        ;
+
+        
+    
+    
+            marker_bc485c2954fa7cd67d204d668c3eca90.bindTooltip(
+                `<div>
+                     Tiger Hill
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bc485c2954fa7cd67d204d668c3eca90.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_781ec1b42db7cee93b244ec8f868a439 = L.marker(
+                [40.760263739877175, -73.82842440158129],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_2fd3847916aaff731a8f3f99f7ba6a6b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b97012183fae67dcda219053066bfd3d = $(`<div id="html_b97012183fae67dcda219053066bfd3d" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Miaow Sushi<br><b>Address:</b> 13649 Roosevelt Ave, Flushing, NY 11354<br><b>Rating:</b> 0.0 ⭐</div>`)[0];
+                popup_2fd3847916aaff731a8f3f99f7ba6a6b.setContent(html_b97012183fae67dcda219053066bfd3d);
+            
+        
+
+        marker_781ec1b42db7cee93b244ec8f868a439.bindPopup(popup_2fd3847916aaff731a8f3f99f7ba6a6b)
+        ;
+
+        
+    
+    
+            marker_781ec1b42db7cee93b244ec8f868a439.bindTooltip(
+                `<div>
+                     Miaow Sushi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_781ec1b42db7cee93b244ec8f868a439.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_6f918b35c1111d5b853e0fb5dbd04c42 = L.marker(
+                [40.75964499999999, -73.829045],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_43172f84da3bad79f81a11a8bed83b11 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fc139313378096b18c2c26620e4d5557 = $(`<div id="html_fc139313378096b18c2c26620e4d5557" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Gong Cha<br><b>Address:</b> 136-20 Roosevelt Ave, Flushing, NY 11354<br><b>Rating:</b> 3.6 ⭐</div>`)[0];
+                popup_43172f84da3bad79f81a11a8bed83b11.setContent(html_fc139313378096b18c2c26620e4d5557);
+            
+        
+
+        marker_6f918b35c1111d5b853e0fb5dbd04c42.bindPopup(popup_43172f84da3bad79f81a11a8bed83b11)
+        ;
+
+        
+    
+    
+            marker_6f918b35c1111d5b853e0fb5dbd04c42.bindTooltip(
+                `<div>
+                     Gong Cha
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6f918b35c1111d5b853e0fb5dbd04c42.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_0a35005aeda9e299d383ac0fc18a050b = L.marker(
+                [40.760004706042615, -73.82898632436991],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_68d8b12188ff87f55a8451b01ae5ea1e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_380591e02ae7aa7c5ce6532899c9523f = $(`<div id="html_380591e02ae7aa7c5ce6532899c9523f" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Sweet Home<br><b>Address:</b> 136-31 Roosevelt Ave, Queens, NY 11354<br><b>Rating:</b> 3.0 ⭐</div>`)[0];
+                popup_68d8b12188ff87f55a8451b01ae5ea1e.setContent(html_380591e02ae7aa7c5ce6532899c9523f);
+            
+        
+
+        marker_0a35005aeda9e299d383ac0fc18a050b.bindPopup(popup_68d8b12188ff87f55a8451b01ae5ea1e)
+        ;
+
+        
+    
+    
+            marker_0a35005aeda9e299d383ac0fc18a050b.bindTooltip(
+                `<div>
+                     Sweet Home
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0a35005aeda9e299d383ac0fc18a050b.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_e6b1472b6b0425ab5436fc198bb6b651 = L.marker(
+                [40.76205508209753, -73.8270872],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_aef29d036547d3986aed17a713d2f429 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1a6b189ca66579c7efe39ed7fa280c9b = $(`<div id="html_1a6b189ca66579c7efe39ed7fa280c9b" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Nap Tea<br><b>Address:</b> 37-13 Union St, Flushing, NY 11354<br><b>Rating:</b> 4.1 ⭐</div>`)[0];
+                popup_aef29d036547d3986aed17a713d2f429.setContent(html_1a6b189ca66579c7efe39ed7fa280c9b);
+            
+        
+
+        marker_e6b1472b6b0425ab5436fc198bb6b651.bindPopup(popup_aef29d036547d3986aed17a713d2f429)
+        ;
+
+        
+    
+    
+            marker_e6b1472b6b0425ab5436fc198bb6b651.bindTooltip(
+                `<div>
+                     Nap Tea
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e6b1472b6b0425ab5436fc198bb6b651.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_241a421c099d6bcfb233c760a080d48e = L.marker(
+                [40.75894128506281, -73.8302976],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_384a634b342106aeda57e58dadabe4a6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cb704a013a99d795e3c61564c0ee92d1 = $(`<div id="html_cb704a013a99d795e3c61564c0ee92d1" style="width: 100.0%; height: 100.0%;"><b>Name:</b> N25 Nitro Tea & Coffee<br><b>Address:</b> 135-37 40th Rd, Flushing, NY 11354<br><b>Rating:</b> 4.4 ⭐</div>`)[0];
+                popup_384a634b342106aeda57e58dadabe4a6.setContent(html_cb704a013a99d795e3c61564c0ee92d1);
+            
+        
+
+        marker_241a421c099d6bcfb233c760a080d48e.bindPopup(popup_384a634b342106aeda57e58dadabe4a6)
+        ;
+
+        
+    
+    
+            marker_241a421c099d6bcfb233c760a080d48e.bindTooltip(
+                `<div>
+                     N25 Nitro Tea & Coffee
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_241a421c099d6bcfb233c760a080d48e.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_879949ecad25597551cbf260e5af0b94 = L.marker(
+                [40.76033699999999, -73.8292169739112],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_b2a63c6ac8b8059749c9914838dc9c94 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_551a2e52e412b269c8e4fd66efe23756 = $(`<div id="html_551a2e52e412b269c8e4fd66efe23756" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Mango Mango Dessert<br><b>Address:</b> 136-28 39th Ave, Flushing, NY 11354<br><b>Rating:</b> 3.9 ⭐</div>`)[0];
+                popup_b2a63c6ac8b8059749c9914838dc9c94.setContent(html_551a2e52e412b269c8e4fd66efe23756);
+            
+        
+
+        marker_879949ecad25597551cbf260e5af0b94.bindPopup(popup_b2a63c6ac8b8059749c9914838dc9c94)
+        ;
+
+        
+    
+    
+            marker_879949ecad25597551cbf260e5af0b94.bindTooltip(
+                `<div>
+                     Mango Mango Dessert
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_879949ecad25597551cbf260e5af0b94.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_a537bcc839f163084bfe9481092afd65 = L.marker(
+                [40.759589999999996, -73.83048],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_8b449cfd8ea04eb6dfaa17d3b5377b96 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d325843eb1c81bef9a241e559da489cf = $(`<div id="html_d325843eb1c81bef9a241e559da489cf" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Tiger Sugar<br><b>Address:</b> 135-45 Roosevelt Ave, New York, NY 11354<br><b>Rating:</b> 4.2 ⭐</div>`)[0];
+                popup_8b449cfd8ea04eb6dfaa17d3b5377b96.setContent(html_d325843eb1c81bef9a241e559da489cf);
+            
+        
+
+        marker_a537bcc839f163084bfe9481092afd65.bindPopup(popup_8b449cfd8ea04eb6dfaa17d3b5377b96)
+        ;
+
+        
+    
+    
+            marker_a537bcc839f163084bfe9481092afd65.bindTooltip(
+                `<div>
+                     Tiger Sugar
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a537bcc839f163084bfe9481092afd65.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_046c339f62c1601f748555655793f8f2 = L.marker(
+                [40.759580000000014, -73.8305],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_34c19af7eb178d5a958c66a43016f70a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7e8a9356cf618f6467bbb68398749bc0 = $(`<div id="html_7e8a9356cf618f6467bbb68398749bc0" style="width: 100.0%; height: 100.0%;"><b>Name:</b> CoCo Fresh Tea & Juice<br><b>Address:</b> 39-22 Main St, Flushing, NY 11354<br><b>Rating:</b> 3.6 ⭐</div>`)[0];
+                popup_34c19af7eb178d5a958c66a43016f70a.setContent(html_7e8a9356cf618f6467bbb68398749bc0);
+            
+        
+
+        marker_046c339f62c1601f748555655793f8f2.bindPopup(popup_34c19af7eb178d5a958c66a43016f70a)
+        ;
+
+        
+    
+    
+            marker_046c339f62c1601f748555655793f8f2.bindTooltip(
+                `<div>
+                     CoCo Fresh Tea & Juice
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_046c339f62c1601f748555655793f8f2.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_3c0a6b32a6c233c6490e948696a37c3b = L.marker(
+                [40.760615499999986, -73.8296842],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_73ba3444403d10b58706192adcfdcf68 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_aac44c9bd70d36802423343e1d7243cc = $(`<div id="html_aac44c9bd70d36802423343e1d7243cc" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Kome<br><b>Address:</b> 136-17 39th Ave, Ste GB-4, Flushing, NY 11354<br><b>Rating:</b> 4.4 ⭐</div>`)[0];
+                popup_73ba3444403d10b58706192adcfdcf68.setContent(html_aac44c9bd70d36802423343e1d7243cc);
+            
+        
+
+        marker_3c0a6b32a6c233c6490e948696a37c3b.bindPopup(popup_73ba3444403d10b58706192adcfdcf68)
+        ;
+
+        
+    
+    
+            marker_3c0a6b32a6c233c6490e948696a37c3b.bindTooltip(
+                `<div>
+                     Kome
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3c0a6b32a6c233c6490e948696a37c3b.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_cc387a48dc506ab397fcf20a14ff9a7f = L.marker(
+                [40.75858, -73.83152],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_95c69a20ffc0f3851636fd4ce1adc48b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a8bedf43a3f3873b2cdbcfdb193ea2eb = $(`<div id="html_a8bedf43a3f3873b2cdbcfdb193ea2eb" style="width: 100.0%; height: 100.0%;"><b>Name:</b> CHAYANN<br><b>Address:</b> 40-09 Prince St, Flushing, NY 11354<br><b>Rating:</b> 3.9 ⭐</div>`)[0];
+                popup_95c69a20ffc0f3851636fd4ce1adc48b.setContent(html_a8bedf43a3f3873b2cdbcfdb193ea2eb);
+            
+        
+
+        marker_cc387a48dc506ab397fcf20a14ff9a7f.bindPopup(popup_95c69a20ffc0f3851636fd4ce1adc48b)
+        ;
+
+        
+    
+    
+            marker_cc387a48dc506ab397fcf20a14ff9a7f.bindTooltip(
+                `<div>
+                     CHAYANN
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_cc387a48dc506ab397fcf20a14ff9a7f.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_6f3b64f82061148cec10a0215271b6fa = L.marker(
+                [40.75950199999999, -73.83103],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_08999ae05f6df76761db15efe24005dc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cd2e43440fd8035c48cfbd542b21554e = $(`<div id="html_cd2e43440fd8035c48cfbd542b21554e" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Cotti Coffee<br><b>Address:</b> 135-29 Roosevelt Ave, Flushing, NY 11354<br><b>Rating:</b> 3.3 ⭐</div>`)[0];
+                popup_08999ae05f6df76761db15efe24005dc.setContent(html_cd2e43440fd8035c48cfbd542b21554e);
+            
+        
+
+        marker_6f3b64f82061148cec10a0215271b6fa.bindPopup(popup_08999ae05f6df76761db15efe24005dc)
+        ;
+
+        
+    
+    
+            marker_6f3b64f82061148cec10a0215271b6fa.bindTooltip(
+                `<div>
+                     Cotti Coffee
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6f3b64f82061148cec10a0215271b6fa.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_89e39e609fb5e1015e6ab34550b5cb18 = L.marker(
+                [40.760780000000004, -73.83055],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_0808467f3cb72e2e67ee62311b55d8f1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_987bfef7f81df1aae8a8664bd72b265f = $(`<div id="html_987bfef7f81df1aae8a8664bd72b265f" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Tea By Do<br><b>Address:</b> 38-03 Main St, Flushing, NY 11354<br><b>Rating:</b> 3.9 ⭐</div>`)[0];
+                popup_0808467f3cb72e2e67ee62311b55d8f1.setContent(html_987bfef7f81df1aae8a8664bd72b265f);
+            
+        
+
+        marker_89e39e609fb5e1015e6ab34550b5cb18.bindPopup(popup_0808467f3cb72e2e67ee62311b55d8f1)
+        ;
+
+        
+    
+    
+            marker_89e39e609fb5e1015e6ab34550b5cb18.bindTooltip(
+                `<div>
+                     Tea By Do
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_89e39e609fb5e1015e6ab34550b5cb18.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_fbc0ee192e687ad809add6c6498a9de8 = L.marker(
+                [40.75945, -73.83195000000002],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_0b845f307de285073a21c64bc8760b53 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d33aa38c8e26f2a0b3a2a10e7c85ef5e = $(`<div id="html_d33aa38c8e26f2a0b3a2a10e7c85ef5e" style="width: 100.0%; height: 100.0%;"><b>Name:</b> NaiSnow Tea and Bakery<br><b>Address:</b> 39-07 Prince St, Flushing, NY 11354<br><b>Rating:</b> 3.7 ⭐</div>`)[0];
+                popup_0b845f307de285073a21c64bc8760b53.setContent(html_d33aa38c8e26f2a0b3a2a10e7c85ef5e);
+            
+        
+
+        marker_fbc0ee192e687ad809add6c6498a9de8.bindPopup(popup_0b845f307de285073a21c64bc8760b53)
+        ;
+
+        
+    
+    
+            marker_fbc0ee192e687ad809add6c6498a9de8.bindTooltip(
+                `<div>
+                     NaiSnow Tea and Bakery
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fbc0ee192e687ad809add6c6498a9de8.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_d38bc751b423d462913bfd6eddbde60f = L.marker(
+                [40.75945, -73.83195000000002],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_330bb0b7b803b6f4319bff115ac3aa96 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c01f4520cfe41b5cb4939b3794c0c5cd = $(`<div id="html_c01f4520cfe41b5cb4939b3794c0c5cd" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Auntea Jenny<br><b>Address:</b> 39-07 Prince St, Flushing, NY 11354<br><b>Rating:</b> 4.5 ⭐</div>`)[0];
+                popup_330bb0b7b803b6f4319bff115ac3aa96.setContent(html_c01f4520cfe41b5cb4939b3794c0c5cd);
+            
+        
+
+        marker_d38bc751b423d462913bfd6eddbde60f.bindPopup(popup_330bb0b7b803b6f4319bff115ac3aa96)
+        ;
+
+        
+    
+    
+            marker_d38bc751b423d462913bfd6eddbde60f.bindTooltip(
+                `<div>
+                     Auntea Jenny
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d38bc751b423d462913bfd6eddbde60f.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_958e07a67c9cebeafff18d0b9e3ae492 = L.marker(
+                [40.75891849839419, -73.83262260378399],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_16dc535ed0fbbe8e0b7e756f3bf460ec = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_182ef1971f47130bad51828239008319 = $(`<div id="html_182ef1971f47130bad51828239008319" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Zaza Tea<br><b>Address:</b> 133-51 Roosevelt Ave, Ste 201, Flushing, NY 11354<br><b>Rating:</b> 3.2 ⭐</div>`)[0];
+                popup_16dc535ed0fbbe8e0b7e756f3bf460ec.setContent(html_182ef1971f47130bad51828239008319);
+            
+        
+
+        marker_958e07a67c9cebeafff18d0b9e3ae492.bindPopup(popup_16dc535ed0fbbe8e0b7e756f3bf460ec)
+        ;
+
+        
+    
+    
+            marker_958e07a67c9cebeafff18d0b9e3ae492.bindTooltip(
+                `<div>
+                     Zaza Tea
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_958e07a67c9cebeafff18d0b9e3ae492.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_c574bf6207dd0643bd5200f4973b1fb5 = L.marker(
+                [40.761241990220164, -73.83079413715068],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_37834facd5531ea69f2101fce9c40225 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4efdb5bacfde337ad47694548382cc56 = $(`<div id="html_4efdb5bacfde337ad47694548382cc56" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Laankee<br><b>Address:</b> 37-11 Main St, Stall  22, Queens, NY 11354<br><b>Rating:</b> 4.1 ⭐</div>`)[0];
+                popup_37834facd5531ea69f2101fce9c40225.setContent(html_4efdb5bacfde337ad47694548382cc56);
+            
+        
+
+        marker_c574bf6207dd0643bd5200f4973b1fb5.bindPopup(popup_37834facd5531ea69f2101fce9c40225)
+        ;
+
+        
+    
+    
+            marker_c574bf6207dd0643bd5200f4973b1fb5.bindTooltip(
+                `<div>
+                     Laankee
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c574bf6207dd0643bd5200f4973b1fb5.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_051f0f67af8963c470bce1639850e045 = L.marker(
+                [40.761443199999995, -73.830885],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_5e42145993e5ae172736d996fa9abe43 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_295a3ff84749adaf631c7955da1026f2 = $(`<div id="html_295a3ff84749adaf631c7955da1026f2" style="width: 100.0%; height: 100.0%;"><b>Name:</b> TBaar<br><b>Address:</b> 3711 Main St Hk Food Ct, Queens, NY 11354<br><b>Rating:</b> 0.0 ⭐</div>`)[0];
+                popup_5e42145993e5ae172736d996fa9abe43.setContent(html_295a3ff84749adaf631c7955da1026f2);
+            
+        
+
+        marker_051f0f67af8963c470bce1639850e045.bindPopup(popup_5e42145993e5ae172736d996fa9abe43)
+        ;
+
+        
+    
+    
+            marker_051f0f67af8963c470bce1639850e045.bindTooltip(
+                `<div>
+                     TBaar
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_051f0f67af8963c470bce1639850e045.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_e6790cebf43cdbff2946891087291618 = L.marker(
+                [40.76124950406923, -73.8307961],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_2526b2f7a933ab545d591de54374084b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e1a0b08b340e028df54bb2615ce713f4 = $(`<div id="html_e1a0b08b340e028df54bb2615ce713f4" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Coco<br><b>Address:</b> 37-11 Main St, Ste 6 FC, Flushing, NY 11354<br><b>Rating:</b> 5.0 ⭐</div>`)[0];
+                popup_2526b2f7a933ab545d591de54374084b.setContent(html_e1a0b08b340e028df54bb2615ce713f4);
+            
+        
+
+        marker_e6790cebf43cdbff2946891087291618.bindPopup(popup_2526b2f7a933ab545d591de54374084b)
+        ;
+
+        
+    
+    
+            marker_e6790cebf43cdbff2946891087291618.bindTooltip(
+                `<div>
+                     Coco
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e6790cebf43cdbff2946891087291618.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_9901ba472d029f74b36035398d0b49f9 = L.marker(
+                [40.759646115665994, -73.83219154403531],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_bfc5d94a9a95cd4870b1b1643892a18a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c94aceb27e0f6c67c3581f218b23facf = $(`<div id="html_c94aceb27e0f6c67c3581f218b23facf" style="width: 100.0%; height: 100.0%;"><b>Name:</b> 39 Prince Cafe<br><b>Address:</b> 39-07 Prince St, Flushing, NY 11354<br><b>Rating:</b> 3.8 ⭐</div>`)[0];
+                popup_bfc5d94a9a95cd4870b1b1643892a18a.setContent(html_c94aceb27e0f6c67c3581f218b23facf);
+            
+        
+
+        marker_9901ba472d029f74b36035398d0b49f9.bindPopup(popup_bfc5d94a9a95cd4870b1b1643892a18a)
+        ;
+
+        
+    
+    
+            marker_9901ba472d029f74b36035398d0b49f9.bindTooltip(
+                `<div>
+                     39 Prince Cafe
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9901ba472d029f74b36035398d0b49f9.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_59fe15f6a1227694df74a1287a9ce64a = L.marker(
+                [40.758707151961836, -73.83308539133998],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_e8a8a38de7cd47f35e6550340917b3e2 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7b0b09fede8da61f8f95e93d7b4cf378 = $(`<div id="html_7b0b09fede8da61f8f95e93d7b4cf378" style="width: 100.0%; height: 100.0%;"><b>Name:</b> D T Restaurant<br><b>Address:</b> 133-35 Roosevelt Ave, Ste 3, Flushing, NY 11354<br><b>Rating:</b> 4.1 ⭐</div>`)[0];
+                popup_e8a8a38de7cd47f35e6550340917b3e2.setContent(html_7b0b09fede8da61f8f95e93d7b4cf378);
+            
+        
+
+        marker_59fe15f6a1227694df74a1287a9ce64a.bindPopup(popup_e8a8a38de7cd47f35e6550340917b3e2)
+        ;
+
+        
+    
+    
+            marker_59fe15f6a1227694df74a1287a9ce64a.bindTooltip(
+                `<div>
+                     D T Restaurant
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_59fe15f6a1227694df74a1287a9ce64a.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_89bf3a5304126cc073b94bc32352a4ef = L.marker(
+                [40.760970000000015, -73.83147],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_2988f58a4cdeaae0a4f4239d75b5b0ef = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ef80f510b376b42872bdb3a4a9664704 = $(`<div id="html_ef80f510b376b42872bdb3a4a9664704" style="width: 100.0%; height: 100.0%;"><b>Name:</b> One Nice Tea<br><b>Address:</b> 37-12 Main St, Flushing, NY 11354<br><b>Rating:</b> 2.7 ⭐</div>`)[0];
+                popup_2988f58a4cdeaae0a4f4239d75b5b0ef.setContent(html_ef80f510b376b42872bdb3a4a9664704);
+            
+        
+
+        marker_89bf3a5304126cc073b94bc32352a4ef.bindPopup(popup_2988f58a4cdeaae0a4f4239d75b5b0ef)
+        ;
+
+        
+    
+    
+            marker_89bf3a5304126cc073b94bc32352a4ef.bindTooltip(
+                `<div>
+                     One Nice Tea
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_89bf3a5304126cc073b94bc32352a4ef.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_072e7e45d5d48b0e52c9f9e0d3b6cf21 = L.marker(
+                [40.7588225, -73.83318562331479],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_dd4c0beeac8b7486563a884ce38dd771 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7315312c12ea824cf528680d7ca34f13 = $(`<div id="html_7315312c12ea824cf528680d7ca34f13" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Happy Lemon<br><b>Address:</b> 133-35 Roosevelt Ave, Ste 11, Flushing, NY 11354<br><b>Rating:</b> 3.9 ⭐</div>`)[0];
+                popup_dd4c0beeac8b7486563a884ce38dd771.setContent(html_7315312c12ea824cf528680d7ca34f13);
+            
+        
+
+        marker_072e7e45d5d48b0e52c9f9e0d3b6cf21.bindPopup(popup_dd4c0beeac8b7486563a884ce38dd771)
+        ;
+
+        
+    
+    
+            marker_072e7e45d5d48b0e52c9f9e0d3b6cf21.bindTooltip(
+                `<div>
+                     Happy Lemon
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_072e7e45d5d48b0e52c9f9e0d3b6cf21.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_f6bbb70dce9cfdaf3f87eb1892622f78 = L.marker(
+                [40.76058000000001, -73.83213],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_e2cc5036691b5539e191440f762afa79 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f39e923fc9724f710fbb5bc21ffaee75 = $(`<div id="html_f39e923fc9724f710fbb5bc21ffaee75" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Teazzi Tea Shop<br><b>Address:</b> 135-17 38th Ave, Flushing, NY 11354<br><b>Rating:</b> 4.1 ⭐</div>`)[0];
+                popup_e2cc5036691b5539e191440f762afa79.setContent(html_f39e923fc9724f710fbb5bc21ffaee75);
+            
+        
+
+        marker_f6bbb70dce9cfdaf3f87eb1892622f78.bindPopup(popup_e2cc5036691b5539e191440f762afa79)
+        ;
+
+        
+    
+    
+            marker_f6bbb70dce9cfdaf3f87eb1892622f78.bindTooltip(
+                `<div>
+                     Teazzi Tea Shop
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f6bbb70dce9cfdaf3f87eb1892622f78.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_85b0d12a9448e201860df10e74c8c6e7 = L.marker(
+                [40.764355254974596, -73.828251],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_edcd1c19588f7f2fd4b746fc3c16e717 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0f42d5c90c608822e78e4f4c41d22a6a = $(`<div id="html_0f42d5c90c608822e78e4f4c41d22a6a" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Umi Tea Fried Chicken & Ramen<br><b>Address:</b> 3542 Union St, New York, NY 11354<br><b>Rating:</b> 3.9 ⭐</div>`)[0];
+                popup_edcd1c19588f7f2fd4b746fc3c16e717.setContent(html_0f42d5c90c608822e78e4f4c41d22a6a);
+            
+        
+
+        marker_85b0d12a9448e201860df10e74c8c6e7.bindPopup(popup_edcd1c19588f7f2fd4b746fc3c16e717)
+        ;
+
+        
+    
+    
+            marker_85b0d12a9448e201860df10e74c8c6e7.bindTooltip(
+                `<div>
+                     Umi Tea Fried Chicken & Ramen
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_85b0d12a9448e201860df10e74c8c6e7.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_0665383f0216b2e0f1e16f109074d417 = L.marker(
+                [40.759969999999996, -73.83278],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_b6c36eac114e24079d29c356b82ff371 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_86fed396d85dfcf076b658fa2d090112 = $(`<div id="html_86fed396d85dfcf076b658fa2d090112" style="width: 100.0%; height: 100.0%;"><b>Name:</b> TSAôCAA<br><b>Address:</b> 38-04 Prince St, Flushing, NY 11354<br><b>Rating:</b> 3.9 ⭐</div>`)[0];
+                popup_b6c36eac114e24079d29c356b82ff371.setContent(html_86fed396d85dfcf076b658fa2d090112);
+            
+        
+
+        marker_0665383f0216b2e0f1e16f109074d417.bindPopup(popup_b6c36eac114e24079d29c356b82ff371)
+        ;
+
+        
+    
+    
+            marker_0665383f0216b2e0f1e16f109074d417.bindTooltip(
+                `<div>
+                     TSAôCAA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0665383f0216b2e0f1e16f109074d417.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_546f8e862f714ff8339d52912e1e9a22 = L.marker(
+                [40.76003514541304, -73.83280110000001],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_2776f1dcef7c4120b02f600e785cacd6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b4268b0d8ce6f67d08e958a8ebe3511c = $(`<div id="html_b4268b0d8ce6f67d08e958a8ebe3511c" style="width: 100.0%; height: 100.0%;"><b>Name:</b> HEYTEA<br><b>Address:</b> 38-02 Prince St, Queens, NY 11354<br><b>Rating:</b> 4.5 ⭐</div>`)[0];
+                popup_2776f1dcef7c4120b02f600e785cacd6.setContent(html_b4268b0d8ce6f67d08e958a8ebe3511c);
+            
+        
+
+        marker_546f8e862f714ff8339d52912e1e9a22.bindPopup(popup_2776f1dcef7c4120b02f600e785cacd6)
+        ;
+
+        
+    
+    
+            marker_546f8e862f714ff8339d52912e1e9a22.bindTooltip(
+                `<div>
+                     HEYTEA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_546f8e862f714ff8339d52912e1e9a22.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_f627fa585df1b89c8f0a35b12a12a5b8 = L.marker(
+                [40.76167, -73.83154],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_baca256732caf19986a4c39a048e7363 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_516cc693e4b7a6bdc9997e4373f7d9ad = $(`<div id="html_516cc693e4b7a6bdc9997e4373f7d9ad" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Heytea<br><b>Address:</b> 36-56 Main St, Flushing, NY 11354<br><b>Rating:</b> 4.1 ⭐</div>`)[0];
+                popup_baca256732caf19986a4c39a048e7363.setContent(html_516cc693e4b7a6bdc9997e4373f7d9ad);
+            
+        
+
+        marker_f627fa585df1b89c8f0a35b12a12a5b8.bindPopup(popup_baca256732caf19986a4c39a048e7363)
+        ;
+
+        
+    
+    
+            marker_f627fa585df1b89c8f0a35b12a12a5b8.bindTooltip(
+                `<div>
+                     Heytea
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f627fa585df1b89c8f0a35b12a12a5b8.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_d06d708ef21faef66595c72a955c6627 = L.marker(
+                [40.76047000000001, -73.83258],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_9ea29a2262e81dd9b9a781ed5f7f87db = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2899ea3a9a921a0f6054cc68a947011e = $(`<div id="html_2899ea3a9a921a0f6054cc68a947011e" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Tea Pulse<br><b>Address:</b> 37-13 Prince St, Flushing, NY 11354<br><b>Rating:</b> 4.0 ⭐</div>`)[0];
+                popup_9ea29a2262e81dd9b9a781ed5f7f87db.setContent(html_2899ea3a9a921a0f6054cc68a947011e);
+            
+        
+
+        marker_d06d708ef21faef66595c72a955c6627.bindPopup(popup_9ea29a2262e81dd9b9a781ed5f7f87db)
+        ;
+
+        
+    
+    
+            marker_d06d708ef21faef66595c72a955c6627.bindTooltip(
+                `<div>
+                     Tea Pulse
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d06d708ef21faef66595c72a955c6627.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_f88a3ed4dc96bef94c46bd920fe80346 = L.marker(
+                [40.76098122918862, -73.8321668],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_b69ec76660ea576b7081bdf428884dcf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f85e0ca7fbe64d65f1149dfd73add24b = $(`<div id="html_f85e0ca7fbe64d65f1149dfd73add24b" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Arteassan<br><b>Address:</b> 135-22 37th Ave, Queens, NY 11354<br><b>Rating:</b> 4.0 ⭐</div>`)[0];
+                popup_b69ec76660ea576b7081bdf428884dcf.setContent(html_f85e0ca7fbe64d65f1149dfd73add24b);
+            
+        
+
+        marker_f88a3ed4dc96bef94c46bd920fe80346.bindPopup(popup_b69ec76660ea576b7081bdf428884dcf)
+        ;
+
+        
+    
+    
+            marker_f88a3ed4dc96bef94c46bd920fe80346.bindTooltip(
+                `<div>
+                     Arteassan
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f88a3ed4dc96bef94c46bd920fe80346.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_aeb8f3147de95a4a607fa9235815a65e = L.marker(
+                [40.76094489999999, -73.8322365],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_f3a57b8acab7fcc9b8297e32fed87c54 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a5f23430203cae9259967efd255eb263 = $(`<div id="html_a5f23430203cae9259967efd255eb263" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Wuxian Tea<br><b>Address:</b> 135-20 37th Ave, Flushing, NY 11354<br><b>Rating:</b> 3.8 ⭐</div>`)[0];
+                popup_f3a57b8acab7fcc9b8297e32fed87c54.setContent(html_a5f23430203cae9259967efd255eb263);
+            
+        
+
+        marker_aeb8f3147de95a4a607fa9235815a65e.bindPopup(popup_f3a57b8acab7fcc9b8297e32fed87c54)
+        ;
+
+        
+    
+    
+            marker_aeb8f3147de95a4a607fa9235815a65e.bindTooltip(
+                `<div>
+                     Wuxian Tea
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_aeb8f3147de95a4a607fa9235815a65e.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_c0464bb82c236fceedc026912931d319 = L.marker(
+                [40.760180000000005, -73.83303],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_7a09dc1950375d478b23bebfbff157a7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_959d0485a78b943bd2d40f1f4a0ede21 = $(`<div id="html_959d0485a78b943bd2d40f1f4a0ede21" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Tea Scholar<br><b>Address:</b> 37-20 Prince St, Ste 1a, Flushing, NY 11354<br><b>Rating:</b> 3.7 ⭐</div>`)[0];
+                popup_7a09dc1950375d478b23bebfbff157a7.setContent(html_959d0485a78b943bd2d40f1f4a0ede21);
+            
+        
+
+        marker_c0464bb82c236fceedc026912931d319.bindPopup(popup_7a09dc1950375d478b23bebfbff157a7)
+        ;
+
+        
+    
+    
+            marker_c0464bb82c236fceedc026912931d319.bindTooltip(
+                `<div>
+                     Tea Scholar
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c0464bb82c236fceedc026912931d319.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_7f98d1094f86c2f07858e64f6d825d9d = L.marker(
+                [40.76052310000001, -73.8326816],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_5e5c1d6c73ba359ddda7c656cb7d7635 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fb7245e9a74531faba3dd668b61ff6b7 = $(`<div id="html_fb7245e9a74531faba3dd668b61ff6b7" style="width: 100.0%; height: 100.0%;"><b>Name:</b> ? Tea<br><b>Address:</b> 37-11 Prince St, New York, NY 11354<br><b>Rating:</b> 3.3 ⭐</div>`)[0];
+                popup_5e5c1d6c73ba359ddda7c656cb7d7635.setContent(html_fb7245e9a74531faba3dd668b61ff6b7);
+            
+        
+
+        marker_7f98d1094f86c2f07858e64f6d825d9d.bindPopup(popup_5e5c1d6c73ba359ddda7c656cb7d7635)
+        ;
+
+        
+    
+    
+            marker_7f98d1094f86c2f07858e64f6d825d9d.bindTooltip(
+                `<div>
+                     ? Tea
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7f98d1094f86c2f07858e64f6d825d9d.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_1a93730bc6748b0296ccc50f14a85c81 = L.marker(
+                [40.76285109510374, -73.83063796101115],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_e06a88e013adfca9fd1683894495a0c5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_73f87418c04d320516ede290ac6dd136 = $(`<div id="html_73f87418c04d320516ede290ac6dd136" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Sweet Cake<br><b>Address:</b> 137-06 Northern Blvd, Flushing, NY 11354<br><b>Rating:</b> 4.4 ⭐</div>`)[0];
+                popup_e06a88e013adfca9fd1683894495a0c5.setContent(html_73f87418c04d320516ede290ac6dd136);
+            
+        
+
+        marker_1a93730bc6748b0296ccc50f14a85c81.bindPopup(popup_e06a88e013adfca9fd1683894495a0c5)
+        ;
+
+        
+    
+    
+            marker_1a93730bc6748b0296ccc50f14a85c81.bindTooltip(
+                `<div>
+                     Sweet Cake
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1a93730bc6748b0296ccc50f14a85c81.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_f5f38246e7eddf8b346e26df43350260 = L.marker(
+                [40.761282000000016, -73.83239],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_61177a5e273f0ba74cf9748d1521d128 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_69c9d7c73f7d078ff6ed7e07b89560ee = $(`<div id="html_69c9d7c73f7d078ff6ed7e07b89560ee" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Chuan Bistro<br><b>Address:</b> 135-21 37th Ave, Flushing, NY 11354<br><b>Rating:</b> 4.5 ⭐</div>`)[0];
+                popup_61177a5e273f0ba74cf9748d1521d128.setContent(html_69c9d7c73f7d078ff6ed7e07b89560ee);
+            
+        
+
+        marker_f5f38246e7eddf8b346e26df43350260.bindPopup(popup_61177a5e273f0ba74cf9748d1521d128)
+        ;
+
+        
+    
+    
+            marker_f5f38246e7eddf8b346e26df43350260.bindTooltip(
+                `<div>
+                     Chuan Bistro
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f5f38246e7eddf8b346e26df43350260.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_30abdede225a6b9b2a877410b1d9925d = L.marker(
+                [40.76059600000001, -73.832968],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_ae2cfd97bb41d6123a7ed3bbe0f8f27e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_204c844b1d7a3dacdfc41dfc3936d7c3 = $(`<div id="html_204c844b1d7a3dacdfc41dfc3936d7c3" style="width: 100.0%; height: 100.0%;"><b>Name:</b> ChaHalo<br><b>Address:</b> 3706 Prince St, Flushing, NY 11354<br><b>Rating:</b> 4.3 ⭐</div>`)[0];
+                popup_ae2cfd97bb41d6123a7ed3bbe0f8f27e.setContent(html_204c844b1d7a3dacdfc41dfc3936d7c3);
+            
+        
+
+        marker_30abdede225a6b9b2a877410b1d9925d.bindPopup(popup_ae2cfd97bb41d6123a7ed3bbe0f8f27e)
+        ;
+
+        
+    
+    
+            marker_30abdede225a6b9b2a877410b1d9925d.bindTooltip(
+                `<div>
+                     ChaHalo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_30abdede225a6b9b2a877410b1d9925d.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_5d539cc45d6467cedd8416d415a1209a = L.marker(
+                [40.76037999999999, -73.83291000000001],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_ec95ae764e5fa0e38a1159e7e10cdc11 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f19e095493bc217550ffab8406ea338f = $(`<div id="html_f19e095493bc217550ffab8406ea338f" style="width: 100.0%; height: 100.0%;"><b>Name:</b> I’Milky 沐白 - Flushing<br><b>Address:</b> 37-12 Prince St, Flushing, NY 11354<br><b>Rating:</b> 3.2 ⭐</div>`)[0];
+                popup_ec95ae764e5fa0e38a1159e7e10cdc11.setContent(html_f19e095493bc217550ffab8406ea338f);
+            
+        
+
+        marker_5d539cc45d6467cedd8416d415a1209a.bindPopup(popup_ec95ae764e5fa0e38a1159e7e10cdc11)
+        ;
+
+        
+    
+    
+            marker_5d539cc45d6467cedd8416d415a1209a.bindTooltip(
+                `<div>
+                     I’Milky 沐白 - Flushing
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5d539cc45d6467cedd8416d415a1209a.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_c04638764504925c1022c11e217fab37 = L.marker(
+                [40.762582176547156, -73.83143179999999],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_a53fe32b2e70070ea543eea12218b289 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_05332550fca8c33fea5468beb7bb29e9 = $(`<div id="html_05332550fca8c33fea5468beb7bb29e9" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Aidin Bolton<br><b>Address:</b> 123 Main St, Ste 209, Queens, NY 11354<br><b>Rating:</b> 0.0 ⭐</div>`)[0];
+                popup_a53fe32b2e70070ea543eea12218b289.setContent(html_05332550fca8c33fea5468beb7bb29e9);
+            
+        
+
+        marker_c04638764504925c1022c11e217fab37.bindPopup(popup_a53fe32b2e70070ea543eea12218b289)
+        ;
+
+        
+    
+    
+            marker_c04638764504925c1022c11e217fab37.bindTooltip(
+                `<div>
+                     Aidin Bolton
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c04638764504925c1022c11e217fab37.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_546b157c8303600c3916d0cb5e5be75f = L.marker(
+                [40.76123540000001, -73.8327294],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_e84125a6c73231a80cbf50645ceb4470 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_87057ed23f2fb57f230c22be205afce7 = $(`<div id="html_87057ed23f2fb57f230c22be205afce7" style="width: 100.0%; height: 100.0%;"><b>Name:</b> TP Tea<br><b>Address:</b> 36-41 Prince St, Flushing, NY 11354<br><b>Rating:</b> 4.6 ⭐</div>`)[0];
+                popup_e84125a6c73231a80cbf50645ceb4470.setContent(html_87057ed23f2fb57f230c22be205afce7);
+            
+        
+
+        marker_546b157c8303600c3916d0cb5e5be75f.bindPopup(popup_e84125a6c73231a80cbf50645ceb4470)
+        ;
+
+        
+    
+    
+            marker_546b157c8303600c3916d0cb5e5be75f.bindTooltip(
+                `<div>
+                     TP Tea
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_546b157c8303600c3916d0cb5e5be75f.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_2570b8587646968ad4b477658bd60cf6 = L.marker(
+                [40.76256371562764, -73.83159553351312],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_a4591f43e3b3376d62c61cf1d365b6db = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ff73ed5168f0e5c7344f64fcc76ede00 = $(`<div id="html_ff73ed5168f0e5c7344f64fcc76ede00" style="width: 100.0%; height: 100.0%;"><b>Name:</b> T Baar<br><b>Address:</b> 135-36 40th Rd, Flushing, NY 11354<br><b>Rating:</b> 2.8 ⭐</div>`)[0];
+                popup_a4591f43e3b3376d62c61cf1d365b6db.setContent(html_ff73ed5168f0e5c7344f64fcc76ede00);
+            
+        
+
+        marker_2570b8587646968ad4b477658bd60cf6.bindPopup(popup_a4591f43e3b3376d62c61cf1d365b6db)
+        ;
+
+        
+    
+    
+            marker_2570b8587646968ad4b477658bd60cf6.bindTooltip(
+                `<div>
+                     T Baar
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2570b8587646968ad4b477658bd60cf6.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_c663f1360e73b0543449056f648f7c49 = L.marker(
+                [40.76256371562764, -73.83159553351312],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_467925c5b171806e1cfe933d0d6d326a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ce4cc509cbc7c46f39dad93c2330d7f6 = $(`<div id="html_ce4cc509cbc7c46f39dad93c2330d7f6" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Tbaar<br><b>Address:</b> 135-52 Roosevelt Ave, Flushing, NY 11354<br><b>Rating:</b> 3.7 ⭐</div>`)[0];
+                popup_467925c5b171806e1cfe933d0d6d326a.setContent(html_ce4cc509cbc7c46f39dad93c2330d7f6);
+            
+        
+
+        marker_c663f1360e73b0543449056f648f7c49.bindPopup(popup_467925c5b171806e1cfe933d0d6d326a)
+        ;
+
+        
+    
+    
+            marker_c663f1360e73b0543449056f648f7c49.bindTooltip(
+                `<div>
+                     Tbaar
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c663f1360e73b0543449056f648f7c49.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_b042d097ea4ca921aaac26c45cc9d699 = L.marker(
+                [40.760068474992806, -73.83375553083299],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_6407050320d8b89b60ef1a91915294a4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_dcdd11dce86498d8a4da322e4ef94e1b = $(`<div id="html_dcdd11dce86498d8a4da322e4ef94e1b" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Machi Machi<br><b>Address:</b> 133-36 39th Ave, Flushing, NY 11354<br><b>Rating:</b> 3.7 ⭐</div>`)[0];
+                popup_6407050320d8b89b60ef1a91915294a4.setContent(html_dcdd11dce86498d8a4da322e4ef94e1b);
+            
+        
+
+        marker_b042d097ea4ca921aaac26c45cc9d699.bindPopup(popup_6407050320d8b89b60ef1a91915294a4)
+        ;
+
+        
+    
+    
+            marker_b042d097ea4ca921aaac26c45cc9d699.bindTooltip(
+                `<div>
+                     Machi Machi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b042d097ea4ca921aaac26c45cc9d699.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_57a48ac5e58740201c569fab354ebfd6 = L.marker(
+                [40.75751359438961, -73.83564009049903],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_6de5aa0013c965726142dbe82ba3859d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_830ebcf35c031053493e394391fe5f80 = $(`<div id="html_830ebcf35c031053493e394391fe5f80" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Gong Cha<br><b>Address:</b> 40-24 College Point Blvd, Unit B-1, Flushing, NY 11354<br><b>Rating:</b> 3.6 ⭐</div>`)[0];
+                popup_6de5aa0013c965726142dbe82ba3859d.setContent(html_830ebcf35c031053493e394391fe5f80);
+            
+        
+
+        marker_57a48ac5e58740201c569fab354ebfd6.bindPopup(popup_6de5aa0013c965726142dbe82ba3859d)
+        ;
+
+        
+    
+    
+            marker_57a48ac5e58740201c569fab354ebfd6.bindTooltip(
+                `<div>
+                     Gong Cha
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_57a48ac5e58740201c569fab354ebfd6.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_ec9bb2268087f251fc9a0156ebbbcccb = L.marker(
+                [40.76089600000003, -73.833382],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_8fb09e710ba59aa344db9259a675de90 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6178887e56603d397b5312571b645d3e = $(`<div id="html_6178887e56603d397b5312571b645d3e" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Osaka sushi & steak house<br><b>Address:</b> 133-51 37th Ave, Flushing, NY 11354<br><b>Rating:</b> 0.0 ⭐</div>`)[0];
+                popup_8fb09e710ba59aa344db9259a675de90.setContent(html_6178887e56603d397b5312571b645d3e);
+            
+        
+
+        marker_ec9bb2268087f251fc9a0156ebbbcccb.bindPopup(popup_8fb09e710ba59aa344db9259a675de90)
+        ;
+
+        
+    
+    
+            marker_ec9bb2268087f251fc9a0156ebbbcccb.bindTooltip(
+                `<div>
+                     Osaka sushi & steak house
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ec9bb2268087f251fc9a0156ebbbcccb.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_781fae7be9d55c366afe6018bb8f1c69 = L.marker(
+                [40.763848510499535, -73.83138150598275],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_6e666f6ab50bceede7f02dcc56cf3101 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cf600dd06eb8587e166a05193fb9f9f0 = $(`<div id="html_cf600dd06eb8587e166a05193fb9f9f0" style="width: 100.0%; height: 100.0%;"><b>Name:</b> AK Family Coffee<br><b>Address:</b> 35-21 Farrington St, Flushing, NY 11354<br><b>Rating:</b> 4.5 ⭐</div>`)[0];
+                popup_6e666f6ab50bceede7f02dcc56cf3101.setContent(html_cf600dd06eb8587e166a05193fb9f9f0);
+            
+        
+
+        marker_781fae7be9d55c366afe6018bb8f1c69.bindPopup(popup_6e666f6ab50bceede7f02dcc56cf3101)
+        ;
+
+        
+    
+    
+            marker_781fae7be9d55c366afe6018bb8f1c69.bindTooltip(
+                `<div>
+                     AK Family Coffee
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_781fae7be9d55c366afe6018bb8f1c69.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_5ad1b85899d1486f942e554b2fc4fc9e = L.marker(
+                [40.771508999999995, -73.826918],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_542e537d676e34b66d79c11721249922 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6e41f32da390ae33edfd5048205cd95a = $(`<div id="html_6e41f32da390ae33edfd5048205cd95a" style="width: 100.0%; height: 100.0%;"><b>Name:</b> Great East Boba<br><b>Address:</b> 29-30A Union St, Flushing, NY 11354<br><b>Rating:</b> 4.7 ⭐</div>`)[0];
+                popup_542e537d676e34b66d79c11721249922.setContent(html_6e41f32da390ae33edfd5048205cd95a);
+            
+        
+
+        marker_5ad1b85899d1486f942e554b2fc4fc9e.bindPopup(popup_542e537d676e34b66d79c11721249922)
+        ;
+
+        
+    
+    
+            marker_5ad1b85899d1486f942e554b2fc4fc9e.bindTooltip(
+                `<div>
+                     Great East Boba
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5ad1b85899d1486f942e554b2fc4fc9e.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var marker_0920df6e9dcbbdc17ddc584c3b573ded = L.marker(
+                [40.76845668045608, -73.83599851165665],
+                {
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+        var popup_e029518f8de2696eb2c77ef8e31af1db = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5b6919e3682b5d7800ac48ded34596ba = $(`<div id="html_5b6919e3682b5d7800ac48ded34596ba" style="width: 100.0%; height: 100.0%;"><b>Name:</b> A1 Chateraise & Donut<br><b>Address:</b> 31-1 Downing St, Queens, NY 11354<br><b>Rating:</b> 3.3 ⭐</div>`)[0];
+                popup_e029518f8de2696eb2c77ef8e31af1db.setContent(html_5b6919e3682b5d7800ac48ded34596ba);
+            
+        
+
+        marker_0920df6e9dcbbdc17ddc584c3b573ded.bindPopup(popup_e029518f8de2696eb2c77ef8e31af1db)
+        ;
+
+        
+    
+    
+            marker_0920df6e9dcbbdc17ddc584c3b573ded.bindTooltip(
+                `<div>
+                     A1 Chateraise & Donut
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0920df6e9dcbbdc17ddc584c3b573ded.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            var heat_map_d450087ccf261d0584a5a85b353d4d58 = L.heatLayer(
+                [[40.75159, -73.82579], [40.75726000000001, -73.82243], [40.75730500000002, -73.822475], [40.754764000000016, -73.827512], [40.75799, -73.828332], [40.75685363803781, -73.8291453], [40.760223853886295, -73.8264785798832], [40.75696500000001, -73.829318], [40.75720912392782, -73.82941691353558], [40.75832305679002, -73.82882540540041], [40.75800100000001, -73.8299476772982], [40.75815999999999, -73.82982], [40.760283809559596, -73.82817159999995], [40.75933000000001, -73.829155], [40.7593046, -73.82913429999999], [40.759361999999996, -73.8290939], [40.759361999999996, -73.8290939], [40.76018175524394, -73.8284074], [40.76027, -73.82834], [40.760263739877175, -73.82842440158129], [40.75964499999999, -73.829045], [40.760004706042615, -73.82898632436991], [40.76205508209753, -73.8270872], [40.75894128506281, -73.8302976], [40.76033699999999, -73.8292169739112], [40.759589999999996, -73.83048], [40.759580000000014, -73.8305], [40.760615499999986, -73.8296842], [40.75858, -73.83152], [40.75950199999999, -73.83103], [40.760780000000004, -73.83055], [40.75945, -73.83195000000002], [40.75945, -73.83195000000002], [40.75891849839419, -73.83262260378399], [40.761241990220164, -73.83079413715068], [40.761443199999995, -73.830885], [40.76124950406923, -73.8307961], [40.759646115665994, -73.83219154403531], [40.758707151961836, -73.83308539133998], [40.760970000000015, -73.83147], [40.7588225, -73.83318562331479], [40.76058000000001, -73.83213], [40.764355254974596, -73.828251], [40.759969999999996, -73.83278], [40.76003514541304, -73.83280110000001], [40.76167, -73.83154], [40.76047000000001, -73.83258], [40.76098122918862, -73.8321668], [40.76094489999999, -73.8322365], [40.760180000000005, -73.83303], [40.76052310000001, -73.8326816], [40.76285109510374, -73.83063796101115], [40.761282000000016, -73.83239], [40.76059600000001, -73.832968], [40.76037999999999, -73.83291000000001], [40.762582176547156, -73.83143179999999], [40.76123540000001, -73.8327294], [40.76256371562764, -73.83159553351312], [40.76256371562764, -73.83159553351312], [40.760068474992806, -73.83375553083299], [40.75751359438961, -73.83564009049903], [40.76089600000003, -73.833382], [40.763848510499535, -73.83138150598275], [40.771508999999995, -73.826918], [40.76845668045608, -73.83599851165665]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 18,
+  "radius": 50,
+  "blur": 25,
+}
+            );
+        
+    
+            heat_map_d450087ccf261d0584a5a85b353d4d58.addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+            var layer_control_78a8f0adfb1b9a8dc492f332d110cadc_layers = {
+                base_layers : {
+                    "Carto Positron" : tile_layer_25e1dc7c8cfda7c3eaa32d15e5560ab3,
+                    "Carto Dark Matter" : tile_layer_78c9035b09a9deecd4374b71b5b02ccf,
+                },
+                overlays :  {
+                    "Boba Shop Heat Map" : heat_map_d450087ccf261d0584a5a85b353d4d58,
+                },
+            };
+            let layer_control_78a8f0adfb1b9a8dc492f332d110cadc = L.control.layers(
+                layer_control_78a8f0adfb1b9a8dc492f332d110cadc_layers.base_layers,
+                layer_control_78a8f0adfb1b9a8dc492f332d110cadc_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_9fc872284f7b440c6229b965843e29ff);
+
+        
+    
+            tile_layer_25e1dc7c8cfda7c3eaa32d15e5560ab3.addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+    
+                marker_a52b6baa1d0a7b56957f5d1856976be9.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_e7c2d8391ef77d1767305471b606a458.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_944bb3641d8ed9e920bf8cb71c6ce17c.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_04a92a9b019353c1817f9521c0c420c8.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_f47cc72bf77624ffcd66a8ef905744b5.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_b52598cb1653e2aca0b2bd50b1c7ebcc.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_3d6bba70969bba9f36138d2f8769e9e3.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_19d2092e458c1e7f8761dab68cda4bcc.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_ec9c853517a97da4666d1b31a936f1ab.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_e6d809b3f4c338122435f4e22af30460.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_e13d13f4308bccf514bd2fbef716866b.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_19b8b4d79033cb9884b9f1e2bf43d7d0.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_3a04ed4cb551ce1712c898c9deb02044.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_62ce82ddab5290af1c820f8184a4d619.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_ed4923e8ba223fa78295c08800fe1f41.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_2c939511c9a3f83c38d454effa9caf7c.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_1e2b3c69a86a81b18e1bf7f42c5f41f1.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_16ec3b62a45d02ed262147de2e3a8c3d.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_bc485c2954fa7cd67d204d668c3eca90.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_781ec1b42db7cee93b244ec8f868a439.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_6f918b35c1111d5b853e0fb5dbd04c42.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_0a35005aeda9e299d383ac0fc18a050b.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_e6b1472b6b0425ab5436fc198bb6b651.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_241a421c099d6bcfb233c760a080d48e.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_879949ecad25597551cbf260e5af0b94.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_a537bcc839f163084bfe9481092afd65.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_046c339f62c1601f748555655793f8f2.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_3c0a6b32a6c233c6490e948696a37c3b.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_cc387a48dc506ab397fcf20a14ff9a7f.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_6f3b64f82061148cec10a0215271b6fa.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_89e39e609fb5e1015e6ab34550b5cb18.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_fbc0ee192e687ad809add6c6498a9de8.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_d38bc751b423d462913bfd6eddbde60f.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_958e07a67c9cebeafff18d0b9e3ae492.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_c574bf6207dd0643bd5200f4973b1fb5.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_051f0f67af8963c470bce1639850e045.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_e6790cebf43cdbff2946891087291618.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_9901ba472d029f74b36035398d0b49f9.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_59fe15f6a1227694df74a1287a9ce64a.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_89bf3a5304126cc073b94bc32352a4ef.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_072e7e45d5d48b0e52c9f9e0d3b6cf21.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_f6bbb70dce9cfdaf3f87eb1892622f78.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_85b0d12a9448e201860df10e74c8c6e7.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_0665383f0216b2e0f1e16f109074d417.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_546f8e862f714ff8339d52912e1e9a22.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_f627fa585df1b89c8f0a35b12a12a5b8.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_d06d708ef21faef66595c72a955c6627.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_f88a3ed4dc96bef94c46bd920fe80346.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_aeb8f3147de95a4a607fa9235815a65e.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_c0464bb82c236fceedc026912931d319.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_7f98d1094f86c2f07858e64f6d825d9d.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_1a93730bc6748b0296ccc50f14a85c81.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_f5f38246e7eddf8b346e26df43350260.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_30abdede225a6b9b2a877410b1d9925d.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_5d539cc45d6467cedd8416d415a1209a.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_c04638764504925c1022c11e217fab37.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_546b157c8303600c3916d0cb5e5be75f.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_2570b8587646968ad4b477658bd60cf6.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_c663f1360e73b0543449056f648f7c49.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_b042d097ea4ca921aaac26c45cc9d699.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_57a48ac5e58740201c569fab354ebfd6.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_ec9bb2268087f251fc9a0156ebbbcccb.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_781fae7be9d55c366afe6018bb8f1c69.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_5ad1b85899d1486f942e554b2fc4fc9e.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+                marker_0920df6e9dcbbdc17ddc584c3b573ded.setIcon(icon_8e37c14c926db9412e7d92de157b90e8);
+            
+    
+            heat_map_d450087ccf261d0584a5a85b353d4d58.addTo(map_9fc872284f7b440c6229b965843e29ff);
+        
+</script>
+</html>
