@@ -9,7 +9,7 @@ This is the first static map I created, depicting the shift in concentration of 
 
 Notably, through this comparative map, many of the block groups located around where Flushing Main Street would be that had a high concentration of Asian population in 2014 had a decrease in the percentage of Asian population in 2024. This demographic change over time could potentially be interpreted as the displacement of Asian people away from Flushing Main Street as boba shops continue to proliferate in the area. 
 
-![Static map comparing the concentration of Asian population in Flushing at the block group level from 2014 to 2024](asian_pop_flushing_fixed.png)
+![Static map comparing the concentration of Asian population in Flushing at the block group level from 2014 to 2024](asian_pop_flushing_fixed_v2.png)
 
 ## Interactive Map ROUGHT DRAFT!!!!!!
 
