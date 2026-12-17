@@ -11,9 +11,15 @@ Notably, through this comparative map, many of the block groups located around w
 
 ![Static map comparing the concentration of Asian population in Flushing at the block group level from 2014 to 2024](asian_pop_flushing_fixed_v2.png)
 
-## Interactive Map ROUGHT DRAFT!!!!!!
+## Percentage of Population that Have Attained Higher Education Degrees in Flushing, Queens Over Time 
+This is the second static map I created, depicting the shift in percentage of the population that have attained higher education degrees in Flushing at the block group levels from 2014 to 2024. Along with changes in household income and changes in racial demographics, changes in educational attainment has been identified as a demographic sign of gentrification. Notably, the 2024 map shows that there has been a shift in which the percentages of the population pursuing higher education has risen in most block groups. 
 
-This is the interactive map I created, complete with a heat map, custom icons to denote the location of each boba shop, and more! 
+![Static map comparing the percentage of population that have attained higher education degrees at the block group level from 2014 to 2024]
+(flushing_higher_education_2.png)
+
+## Interactive Map
+
+This is the interactive map I created to depict the absolutely insane concentration of boba shops within certain areas of Flushing, complete with a heat map, custom icons to denote the location of each boba shop. 
 
 <iframe src="flushing_boba_webmap_draft.html" height="855" width="100%"></iframe>
 
@@ -21,5 +27,6 @@ You can explore this map in more depth [as its own web page here.](flushing_boba
 
 ### Data sources:
 1. Dataset of all boba shops in Flushing, Queens created and refined by author using a Yelp API. The format was originally a CSV file, but it was geoprocessed into a geodataframe with boba shops that were located only in Flushing. 
-2. Flushing block group boundaries: NJGIN, 2024. Had to filter to just the desired block groups in Flushing, Queens.
-3. ACS 2024 5-year estimate of Table B02001 Race. This was used to calculate the percentage of Asian population in each block group.
+2. Flushing block group boundaries: NJGIN, 2014 and 2024. The author had to filter to just the desired block groups in Flushing, Queens. Thankfully, these geographies were shapefiles that could be inputted directly into my static maps. 
+3. ACS 2014 and 2024 5-year estimate of Table B02001 Race. This was used to calculate the percentage of Asian population in each block group, and then conducted a spatial join to make the data mappable. 
+4. ACS 2014 and 2024 5-year estimate of Table B15003 Educational Attainment for the Population 25 Years and Over. This was used to calculate the percentage of the population in each block group that have achieved at least a Bachelor's Degree or higher, and then conducted a spatial join to make the data mappable. 
