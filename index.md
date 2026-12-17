@@ -14,8 +14,7 @@ Notably, through this comparative map, many of the block groups located around w
 ## Percentage of Population that Have Attained Higher Education Degrees in Flushing, Queens Over Time 
 This is the second static map I created, depicting the shift in percentage of the population that have attained higher education degrees in Flushing at the block group levels from 2014 to 2024. Along with changes in household income and changes in racial demographics, changes in educational attainment has been identified as a demographic sign of gentrification. Notably, the 2024 map shows that there has been a shift in which the percentages of the population pursuing higher education has risen in most block groups. 
 
-![Static map comparing the percentage of population that have attained higher education degrees at the block group level from 2014 to 2024]
-(higher_education_2.png)
+![Static map comparing the percentage of population that have attained higher education degrees at the block group level from 2014 to 2024](higher_education_2.png)
 
 ## Interactive Map
 
